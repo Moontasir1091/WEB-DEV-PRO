@@ -12,7 +12,8 @@
 
 .content{
     max-width: 900px;
-    margin: 0 auto;
+    margin: 0 auto; 
+    /* margin top bottom and left right auto center */
 
 }
 .top_sec h1{
@@ -40,6 +41,8 @@
     overflow: hidden;
 }
 
+/* img sizing  */
+
 .img_container, img{
     width: 310px;
     height: 300px;
@@ -66,7 +69,7 @@
 }
 
 .boigraphy-sec{
-    margin-top: 50px;
+    margin: 50px 0;
 }
 .boigraphy-sec h3{
     margin-bottom: 20px;

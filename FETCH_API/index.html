@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fetch-API</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+    <div class="container">
+        <h1 class="heading">Spicy Meal Food</h1>
+        <div class="meal-container">
+            <form class="meal-container-flex" id="submit">
+
+                <input type="text" id="search" placeholder="Seach for meal Eg: Milk" autocomplete="off" />
+
+                <button class="search-btn" type="submit">
+                    <i class="fas fa-search"></i>
+                </button>
+
+            </form>
+            <button class="random-btn" id="random">Random</button>
+
+        </div>
+
+
+        <p id="meal-reasult-heading" class="meal-reasult-heading">
+            
+        </p>
+
+        <div class="meals-container">
+            <div id="meals" class="all-meals"></div>
+        </div>
+        <div id="single-meal-container"></div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- js file -->
+    <script src="script.js"></script>
+</body>
+
+</html>
